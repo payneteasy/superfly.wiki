@@ -20,7 +20,7 @@ Make sure you use correct username and password.
 h2. Set some system variables
 
 <pre>
-export SSO_PASSWORD=db-user-password
+export SSO_DB_PASSWORD=db-user-password
 export SOURCE_DIR=full-path-to-superfly-sql-src
 </pre>
 
@@ -36,7 +36,7 @@ h2. Install database scheme and run migrations
 
 <pre>
 cd $SOURCE_DIR
-./all_mi.sh
+../mi/all_mi.sh
 ./all-proc.sh
 </pre>
 
