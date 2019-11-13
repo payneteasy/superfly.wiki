@@ -35,8 +35,10 @@ export SOURCE_DIR=~/superfly/superfly-sql/src
 h2. Install database scheme and run migrations
 
 <pre>
+cd ~/superfly/superfly-sql/mi
+./all_mi.sh
+
 cd $SOURCE_DIR
-../mi/all_mi.sh
 ./all-proc.sh
 </pre>
 
